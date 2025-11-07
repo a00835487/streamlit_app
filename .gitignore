@@ -1,0 +1,6 @@
+/venv/*
+__pycache__/
+vendedores_app.py 
+test.py 
+vendedores.xlsx
+.DS_Store
